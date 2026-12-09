@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<title>രാത്രി തുണ (Rathri Thuna)</title>
+<meta name="claude:search" content="Rathri Thuna is a night-time vehicle breakdown and roadside assistance directory for Alappuzha, Ernakulam and Kottayam in Kerala. Visitors detect their location, see the nearest mechanics first and call or WhatsApp them. Dark luxury look with amber accents; Malayalam, English and Hindi. Also called night mechanic finder or breakdown helpline.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;800&family=Noto+Sans+Devanagari:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090E;--bg2:#0D111A;--bg3:#131926;--line:rgba(255,255,255,.12);--amb:#F59E0B;--gold:#FBBF24;--em:#10B981;--tx:#F8FAFC;--mut:#94A3B8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 85% -10%,rgba(251,191,36,.10),transparent 60%),var(--bg);color:var(--tx);font:16px/1.6 'Plus Jakarta Sans','Noto Sans Malayalam','Noto Sans Devanagari',system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(7,9,14,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 0}
+.brand{display:flex;gap:10px;align-items:center}
+.logo{position:relative;width:46px;height:46px;border-radius:14px;background:var(--bg3);border:1px solid var(--line);display:grid;place-items:center;font-size:24px;box-shadow:0 0 24px rgba(251,191,36,.35)}
+.logo i{position:absolute;bottom:-6px;right:-8px;font:800 9px/1 inherit;font-style:normal;background:var(--gold);color:#111;padding:2px 4px;border-radius:6px}
+.brand b{display:block;font-size:19px;line-height:1.2}.brand small{color:var(--mut);font-size:12px}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--bg2)}
+.seg button{border:0;background:none;color:var(--mut);padding:6px 12px;border-radius:999px;font:600 13px inherit;cursor:pointer}
+.seg button.on{background:var(--amb);color:#111}
+.sos{display:flex;gap:8px;padding-bottom:10px;overflow-x:auto}
+.sos a{white-space:nowrap;font-size:12.5px;color:var(--tx);text-decoration:none;border:1px solid var(--line);background:var(--bg2);padding:5px 12px;border-radius:999px}
+.sos a:first-child{border-color:#EF4444;color:#FCA5A5}
+.pill{display:inline-block;margin:26px 0 8px;padding:6px 14px;border:1px solid rgba(251,191,36,.4);color:var(--gold);border-radius:999px;font-size:13px;background:rgba(251,191,36,.07)}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.2;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--mut);max-width:62ch;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:5px 13px;border:1px solid var(--line);border-radius:999px;background:var(--bg2);font-size:14px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:18px;padding:18px;margin:16px 0;backdrop-filter:blur(8px)}
+h2{font-size:20px;margin:0 0 6px}h3{font-size:15px;margin:14px 0 8px;color:var(--gold)}
+p{margin:6px 0}.mut{color:var(--mut);font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--bg3);color:var(--tx);padding:10px 16px;border-radius:12px;font:600 14px inherit;cursor:pointer;text-decoration:none}
+.btn.pri{background:linear-gradient(135deg,var(--gold),var(--amb));color:#111;border:0;box-shadow:0 6px 22px rgba(245,158,11,.35)}
+.btn.wa{border-color:rgba(16,185,129,.5);color:#6EE7B7}
+.btn.sm{padding:6px 10px;font-size:12px;border-radius:9px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pills button{border:1px solid var(--line);background:var(--bg2);color:var(--mut);padding:7px 14px;border-radius:999px;font:600 13px inherit;cursor:pointer}
+.pills button.on{background:var(--amb);color:#111;border-color:var(--amb)}
+input,select,textarea{width:100%;background:var(--bg2);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:10px 12px;font:15px inherit;margin:4px 0}
+label{font-size:13px;color:var(--mut)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.m{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--bg2)}
+.m h4{margin:0;font-size:17px}
+.badge{font-size:11px;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.vb{background:rgba(16,185,129,.15);color:var(--em);border:1px solid rgba(16,185,129,.5)}
+.tb{background:rgba(251,191,36,.12);color:var(--gold);border:1px solid rgba(251,191,36,.4)}
+.dist{color:var(--gold);font-size:13px}
+.adm{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+.hid{display:none!important}
+.photos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 10px}
+.photos figure{flex:0 0 78%;max-width:340px;margin:0;scroll-snap-align:start;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg2)}
+.photos svg{display:block;width:100%;height:auto}
+.photos figcaption{padding:8px 12px;font-size:13px;color:var(--mut)}
+.empty{border-color:rgba(251,191,36,.5);box-shadow:0 0 40px rgba(251,191,36,.12)}
+.strip{display:flex;gap:16px;flex-wrap:wrap;background:var(--bg3);border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:10px}
+details{border-top:1px solid var(--line);padding:8px 0}summary{cursor:pointer;font-weight:600}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--em);color:#04210F;padding:10px 18px;border-radius:12px;font-weight:600;z-index:50;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0 30px;color:var(--mut);font-size:13px;text-align:center}
+.stars button{background:none;border:0;font-size:24px;color:#475569;cursor:pointer}.stars button.on{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="bar">
+<div class="brand"><div class="logo">🌙<i>24x7</i></div><div><b>രാത്രി തുണ</b><small>Rathri Thuna</small></div></div>
+<div class="seg" id="lang"><button data-l="ml">മലയാളം</button><button data-l="en">English</button><button data-l="hi">हिन्दी</button></div>
+</div>
+<div class="sos"><a href="tel:112">🚨 <span data-i="sos"></span>: 112</a><a href="tel:101">🔥 <span data-i="fire"></span>: 101</a><a href="tel:108">🚑 <span data-i="amb"></span>: 108</a></div>
+</div></header>
+
+<main class="wrap">
+<span class="pill" data-i="pill"></span>
+<h1 data-i="h1"></h1>
+<p class="sub" data-i="sub"></p>
+<div class="chips"><span class="chip">📍 <span data-i="d_alp"></span></span><span class="chip">📍 <span data-i="d_ekm"></span></span><span class="chip">📍 <span data-i="d_ktm"></span></span></div>
+
+<section class="card" id="locBox">
+<h2 data-i="locT"></h2><p class="mut" data-i="locD"></p>
+<div class="row"><button class="btn pri" id="detect" data-i="detect"></button>
+<select id="town" style="flex:1;min-width:180px;width:auto"></select></div>
+<p class="dist" id="locStat"></p>
+</section>
+
+<section class="card">
+<h2>🛟 <span data-i="deskT"></span></h2><p class="mut" data-i="deskD"></p>
+<div class="row"><a class="btn pri" href="tel:+917356250424">📞 +91 73562 50424</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/917356250424">💬 WhatsApp</a></div>
+<div id="deskExtra" class="row" style="margin-top:10px"></div>
+</section>
+
+<section class="card" id="adminStrip" class="hid"></section>
+
+<section class="card">
+<h3 data-i="f1"></h3><div class="row pills" id="pD"></div>
+<h3 data-i="f2"></h3><div class="row pills" id="pS"></div>
+<h3 data-i="f3"></h3>
+<div class="row"><input id="q" style="flex:1;min-width:200px;width:auto" data-p="qph"><button class="btn" id="reset" data-i="reset"></button></div>
+</section>
+
+<section id="list" class="grid"></section>
+<section id="empty" class="card empty hid"></section>
+
+<h3 data-i="photoT"></h3>
+<div class="photos" id="photos"></div>
+
+<section class="card">
+<h2>📍 <span data-i="shT"></span></h2><p class="mut" data-i="shD"></p>
+<div class="row"><button class="btn pri" id="gpsShare" data-i="shBtn"></button></div>
+<input id="shNote" data-p="shNote"><input id="shPlace" data-p="shPlace">
+<div class="row"><a class="btn wa hid" id="shWa" target="_blank" rel="noopener" data-i="shSend"></a><button class="btn hid" id="shCopy" data-i="shCopy"></button></div>
+<p class="mut" id="shStat"></p>
+</section>
+
+<section class="card">
+<h2>🛠️ <span data-i="joinT"></span></h2>
+<p><span class="badge tb" data-i="free45"></span> <span data-i="joinD"></span></p>
+<input id="jn" data-p="jn"><input id="jp" inputmode="tel" data-p="jp">
+<select id="jd"><option value="ആലപ്പുഴ">ആലപ്പുഴ</option><option value="എറണാകുളം">എറണാകുളം</option><option value="കോട്ടയം">കോട്ടയം</option></select>
+<input id="ja" data-p="ja"><input id="js" data-p="js">
+<button class="btn pri" id="jSend" data-i="jSend"></button>
+</section>
+
+<section class="card">
+<h2>💳 <span data-i="payT"></span></h2>
+<p><b data-i="free45"></b> → <b data-i="price"></b></p>
+<p class="mut" data-i="payD"></p>
+<div class="row"><button class="btn" id="gpCopy" data-i="gpCopy"></button></div>
+<input id="pn" data-p="pn"><input id="pm" data-p="pm">
+<button class="btn wa" id="pSend" data-i="pSend"></button>
+</section>
+
+<section class="card">
+<h2>⭐ <span data-i="fbT"></span></h2>
+<input id="fn" data-p="fn">
+<select id="fd"><option value="ആലപ്പുഴ">ആലപ്പുഴ</option><option value="എറണാകുളം">എറണാകുളം</option><option value="കോട്ടയം">കോട്ടയം</option></select>
+<div class="stars" id="stars"></div>
+<textarea id="fm" rows="3" data-p="fm"></textarea>
+<div class="row"><button class="btn pri" id="fSave" data-i="fSave"></button><button class="btn wa" id="fWa" data-i="fWa"></button></div>
+<div id="fbList"></div>
+</section>
+
+<section class="card">
+<h2>🧰 <span data-i="safeT"></span></h2>
+<details><summary data-i="safeS"></summary><ul id="safeUl"></ul></details>
+<div class="row" style="margin-top:10px"><button class="btn" id="share" data-i="share"></button></div>
+</section>
+
+<section class="card" id="adminBox">
+<h2>🔐 <span data-i="admT"></span></h2>
+<div id="admLogin" class="row"><input id="pin" type="password" inputmode="numeric" style="flex:1;width:auto" data-p="pin"><button class="btn pri" id="unlock" data-i="unlock"></button></div>
+<div id="admPanel" class="hid">
+<button class="btn sm" id="lockA" data-i="lock"></button>
+<h3 data-i="addT"></h3>
+<input id="an" data-p="an"><input id="ap" inputmode="tel" data-p="ap">
+<select id="ad"><option value="ആലപ്പുഴ">ആലപ്പുഴ</option><option value="എറണാകുളം">എറണാകുളം</option><option value="കോട്ടയം">കോട്ടയം</option></select>
+<input id="aa" data-p="ja">
+<div class="row" id="asv"></div>
+<select id="at"><option value="m" data-i="tM"></option><option value="d" data-i="tD"></option></select>
+<label><input type="checkbox" id="atr" style="width:auto" checked> <span data-i="trial"></span></label><br>
+<label><input type="checkbox" id="av" style="width:auto"> <span data-i="verified"></span></label>
+<div class="row" style="margin-top:8px"><button class="btn pri" id="aAdd" data-i="aAdd"></button><button class="btn" id="aCopy" data-i="aCopy"></button></div>
+<h3 data-i="expT"></h3><div id="expList"></div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p data-i="disc"></p>
+<p><span class="chip">Powered by Netlify</span></p>
+<p>© 2026 രാത്രി തുണ (Rathri Thuna Kerala)</p>
+</div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const ADMIN_PIN="2233",FREE_DAYS=45,FREE_MS=FREE_DAYS*24*60*60*1000,DESK="917356250424";
+const SV=[["heavy","ലോറി / ഹെവി","Lorry / Heavy","लॉरी / हेवी"],["car","കാർ","Car","कार"],["bike","ബൈക്ക്","Bike","बाइक"],["punc","പഞ്ചർ / ബാറ്ററി","Puncture / Battery","पंचर / बैटरी"],["rec","റിക്കവറി","Recovery","रिकवरी"]];
+const DS=[["alp","ആലപ്പുഴ","Alappuzha","अलप्पुझा",9.4981,76.3388],["ekm","എറണാകുളം","Ernakulam","एर्नाकुलम",9.9816,76.2999],["ktm","കോട്ടയം","Kottayam","कोट्टायम",9.5916,76.5222]];
+const TW=[["Alappuzha","ആലപ്പുഴ",9.4981,76.3388,"alp"],["Cherthala","ചേർത്തല",9.6847,76.3358,"alp"],["Kayamkulam","കായംകുളം",9.1748,76.5013,"alp"],["Haripad","ഹരിപ്പാട്",9.2860,76.4580,"alp"],["Chengannur","ചെങ്ങന്നൂർ",9.3159,76.6130,"alp"],["Mavelikkara","മാവേലിക്കര",9.2585,76.5560,"alp"],
+["Vyttila","വൈറ്റില",9.9680,76.3190,"ekm"],["Edappally","ഇടപ്പള്ളി",10.0261,76.3084,"ekm"],["Aluva","ആലുവ",10.1004,76.3570,"ekm"],["Angamaly","അങ്കമാലി",10.1960,76.3860,"ekm"],["Kochi","കൊച്ചി",9.9312,76.2673,"ekm"],["Perumbavoor","പെരുമ്പാവൂർ",10.1139,76.4780,"ekm"],["Muvattupuzha","മൂവാറ്റുപുഴ",9.9894,76.5790,"ekm"],["Kalamassery","കളമശ്ശേരി",10.0530,76.3200,"ekm"],["Thripunithura","തൃപ്പൂണിത്തുറ",9.9430,76.3500,"ekm"],
+["Kottayam","കോട്ടയം",9.5916,76.5222,"ktm"],["Ettumanoor","ഏറ്റുമാനൂർ",9.6700,76.5600,"ktm"],["Changanassery","ചങ്ങനാശ്ശേരി",9.4440,76.5400,"ktm"],["Pala","പാല",9.7090,76.6830,"ktm"],["Vaikom","വൈക്കം",9.7490,76.3960,"ktm"],["Kanjirappally","കാഞ്ഞിരപ്പള്ളി",9.5570,76.7880,"ktm"]];
+const T={
+sos:["എസ്.ഒ.എസ്","SOS","एसओएस"],fire:["ഫയർ & റെസ്ക്യൂ","Fire & Rescue","फायर और रेस्क्यू"],amb:["ആംബുലൻസ്","Ambulance","एम्बुलेंस"],
+pill:["🌙 രാത്രി 10:00 – രാവിലെ 6:00 അടിയന്തര സഹായം","🌙 Night 10:00 PM – 6:00 AM Emergency Assistance","🌙 रात 10:00 – सुबह 6:00 आपातकालीन सहायता"],
+h1:["രാത്രികാല വാഹന ബ്രേക്ക്ഡൗൺ സഹായം","Night Vehicle Breakdown Assistance","रात में वाहन ब्रेकडाउन सहायता"],
+sub:["രാത്രി 10 മണിക്ക് ശേഷം വാഹനം കേടായാൽ ആലപ്പുഴ, എറണാകുളം, കോട്ടയം ജില്ലകളിൽ നൈറ്റ് മെക്കാനിക്ക്, പഞ്ചർ, റിക്കവറി സഹായം ഹെൽപ് ഡെസ്ക് വഴി ലഭിക്കും.","If your vehicle breaks down after 10 PM, connect with night mechanics, puncture and recovery help across Alappuzha, Ernakulam and Kottayam through the help desk.","रात 10 बजे के बाद वाहन खराब हो तो अलप्पुझा, एर्नाकुलम और कोट्टायम में नाइट मैकेनिक, पंचर और रिकवरी सहायता हेल्प डेस्क से मिलेगी।"],
+d_alp:["ആലപ്പുഴ","Alappuzha","अलप्पुझा"],d_ekm:["എറണാകുളം","Ernakulam","एर्नाकुलम"],d_ktm:["കോട്ടയം","Kottayam","कोट्टायम"],
+locT:["നിങ്ങളുടെ ലൊക്കേഷൻ നൽകൂ","Set your location","अपनी लोकेशन चुनें"],locD:["ഏറ്റവും അടുത്തുള്ള മെക്കാനിക്കുകൾ ആദ്യം കാണിക്കും.","Nearest mechanics are shown first.","सबसे नज़दीकी मैकेनिक पहले दिखेंगे।"],
+detect:["📡 എന്റെ ലൊക്കേഷൻ കണ്ടെത്തുക","📡 Detect My Location","📡 मेरी लोकेशन पता करें"],pick:["സ്ഥലം തിരഞ്ഞെടുക്കുക","Pick a town","शहर चुनें"],
+near:["നിങ്ങളുടെ അടുത്ത്","Near","नज़दीक"],gpsFail:["GPS ലഭ്യമല്ല — സ്ഥലം തിരഞ്ഞെടുക്കുക.","GPS unavailable — please pick a town.","GPS उपलब्ध नहीं — शहर चुनें।"],
+deskT:["രാത്രി തുണ ഹെൽപ് ഡെസ്ക്","Rathri Thuna Help Desk","रात्रि तुणा हेल्प डेस्क"],deskD:["ആരെയും കിട്ടിയില്ലെങ്കിൽ ഡെസ്ക് അടുത്തുള്ള മെക്കാനിക്കിനെ ഏകോപിപ്പിക്കും.","If you can’t reach anyone, the desk will coordinate the nearest mechanic.","किसी से संपर्क न हो तो डेस्क नज़दीकी मैकेनिक से जोड़ेगा।"],
+f1:["1. ജില്ല തിരഞ്ഞെടുക്കുക","1. Choose district","1. ज़िला चुनें"],f2:["2. വാഹനം / സർവീസ് തിരഞ്ഞെടുക്കുക","2. Choose vehicle / service","2. वाहन / सेवा चुनें"],f3:["3. അടുത്തുള്ള സ്ഥലം / ഹൈവേ തിരയുക","3. Search nearby place / highway","3. नज़दीकी जगह / हाईवे खोजें"],
+all_d:["എല്ലാ ജില്ലകളും","All districts","सभी ज़िले"],all_s:["എല്ലാ സർവീസുകളും","All services","सभी सेवाएँ"],reset:["ഫിൽറ്റർ മാറ്റുക","Reset Filters","फ़िल्टर रीसेट"],
+qph:["NH 66, NH 544, വൈറ്റില, ആലുവ…","NH 66, NH 544, Vyttila, Aluva…","NH 66, NH 544, वैटिला, आलुवा…"],
+call:["📞 ഇപ്പോൾ വിളിക്കുക","📞 Call Now","📞 अभी कॉल करें"],verified:["അംഗീകൃത","Verified","सत्यापित"],trialB:["45 ദിവസ ട്രയൽ","45-day trial","45 दिन ट्रायल"],
+emT:["ഇവിടെ ലിസ്റ്റ് ചെയ്ത സഹായി ഇല്ല","No listed helper here yet","यहाँ कोई सूचीबद्ध सहायक नहीं"],emD:["ഹെൽപ് ഡെസ്ക്കിനെ വിളിക്കൂ — ഞങ്ങൾ അടുത്തുള്ള മെക്കാനിക്കിനെ ഏർപ്പാടാക്കും.","Call the Help Desk — we’ll arrange the nearest available mechanic.","हेल्प डेस्क को कॉल करें — हम नज़दीकी मैकेनिक की व्यवस्था करेंगे।"],emW:["ഡെസ്ക്കിന് WhatsApp","WhatsApp the Desk","डेस्क को WhatsApp"],
+photoT:["രാത്രി സേവന ദൃശ്യങ്ങൾ","Night repair moments","रात की मरम्मत के दृश्य"],c1:["പഞ്ചർ ശരിയാക്കുന്നു","Fixing a puncture","पंचर ठीक करना"],c2:["കാർ ബ്രേക്ക്ഡൗൺ പരിശോധന","Car breakdown check","कार ब्रेकडाउन जाँच"],c3:["റിക്കവറി ട്രക്ക്","Recovery truck","रिकवरी ट्रक"],
+shT:["അഡ്മിന് ലൊക്കേഷൻ അയയ്ക്കുക","Share Breakdown Location with Admin","एडमिन को लोकेशन भेजें"],shD:["നിങ്ങളുടെ ലൊക്കേഷൻ അഡ്മിന് മാത്രമേ ലഭിക്കൂ.","Your location goes only to the admin.","आपकी लोकेशन सिर्फ़ एडमिन को जाएगी।"],
+shBtn:["📍 GPS എടുക്കുക","📍 Get my GPS","📍 GPS लें"],shNote:["വാഹനം / പ്രശ്നം (ഓപ്ഷണൽ)","Vehicle / issue (optional)","वाहन / समस्या (वैकल्पिक)"],shPlace:["ലാൻഡ്മാർക്ക് / സ്ഥലം (GPS ഇല്ലെങ്കിൽ)","Landmark / place (if no GPS)","लैंडमार्क / जगह (GPS न हो तो)"],shSend:["💬 അഡ്മിന് WhatsApp അയയ്ക്കുക","💬 Send to Admin on WhatsApp","💬 एडमिन को WhatsApp भेजें"],shCopy:["ലൊക്കേഷൻ ലിങ്ക് കോപ്പി","Copy Location Link","लोकेशन लिंक कॉपी"],
+joinT:["മെക്കാനിക്ക് അപേക്ഷ അയയ്ക്കുക","Mechanic Join Request","मैकेनिक आवेदन भेजें"],free45:["ആദ്യ 45 ദിവസം പൂർണ്ണമായും ഫ്രീ","First 45 Days Free","पहले 45 दिन बिल्कुल फ्री"],
+joinD:["45 ദിവസത്തിന് ശേഷം അഡ്മിൻ പുതുക്കിയില്ലെങ്കിൽ ലിസ്റ്റിൽ നിന്ന് മാറും. അപേക്ഷ അഡ്മിൻ പരിശോധിച്ച ശേഷം മാത്രം ചേർക്കും.","Listing auto-expires after 45 days unless the admin renews it. The admin verifies every request before adding.","45 दिन बाद एडमिन नवीनीकरण न करे तो लिस्टिंग हट जाएगी। एडमिन जाँच के बाद ही जोड़ेगा।"],
+jn:["പേര് / വർക്ക്ഷോപ്പ്","Name / Workshop","नाम / वर्कशॉप"],jp:["ഫോൺ / WhatsApp നമ്പർ","Phone / WhatsApp number","फ़ोन / WhatsApp नंबर"],ja:["സേവന മേഖലകൾ / ഹൈവേ","Service areas / highways","सेवा क्षेत्र / हाईवे"],js:["സർവീസ് (ലോറി, കാർ, ബൈക്ക്…)","Services (lorry, car, bike…)","सेवाएँ (लॉरी, कार, बाइक…)"],jSend:["അപേക്ഷ WhatsApp-ൽ അയയ്ക്കുക","Send request on WhatsApp","WhatsApp पर आवेदन भेजें"],
+payT:["പേയ്മെന്റ്","Subscription","सदस्यता"],price:["മാസം ₹380 (Google Pay)","₹380 per month (Google Pay)","₹380 प्रति माह (Google Pay)"],payD:["Google Pay മാത്രം: +91 73562 50424 (7356250424)","Google Pay only: +91 73562 50424 (7356250424)","सिर्फ़ Google Pay: +91 73562 50424 (7356250424)"],gpCopy:["Google Pay നമ്പർ കോപ്പി","Copy Google Pay Number","Google Pay नंबर कॉपी"],pn:["മെക്കാനിക്ക് പേര്","Mechanic name","मैकेनिक का नाम"],pm:["ട്രാൻസാക്ഷൻ ID / കുറിപ്പ്","Transaction ID / note","ट्रांज़ैक्शन ID / नोट"],pSend:["₹380 പേയ്മെന്റ് WhatsApp വഴി ഉറപ്പാക്കുക","Confirm ₹380 Payment via WhatsApp","₹380 भुगतान WhatsApp से पुष्टि करें"],
+fbT:["ഫീഡ്‌ബാക്ക്","Feedback","फ़ीडबैक"],fn:["പേര് / റോൾ","Name / Role","नाम / भूमिका"],fm:["നിങ്ങളുടെ സന്ദേശം","Your message","आपका संदेश"],fSave:["സേവ് ചെയ്യുക","Save","सेव करें"],fWa:["WhatsApp അയയ്ക്കുക","Send on WhatsApp","WhatsApp भेजें"],
+safeT:["രാത്രി സുരക്ഷ","Night safety","रात की सुरक्षा"],safeS:["ബ്രേക്ക്ഡൗൺ ചെക്ക്ലിസ്റ്റ്","Breakdown checklist","ब्रेकडाउन चेकलिस्ट"],share:["സൈറ്റ് പങ്കുവെക്കുക","Share Website","साइट शेयर करें"],
+admT:["അഡ്മിൻ","Admin","एडमिन"],pin:["അഡ്മിൻ PIN","Admin PIN","एडमिन PIN"],unlock:["അൺലോക്ക്","Unlock","अनलॉक"],lock:["ലോക്ക് ചെയ്യുക","Lock Admin","लॉक करें"],addT:["നമ്പർ ചേർക്കുക","Add a number","नंबर जोड़ें"],
+an:["പേര് / വർക്ക്ഷോപ്പ് / ഹെൽപ് ഡെസ്ക് റോൾ","Name / Workshop / Help Desk role","नाम / वर्कशॉप / हेल्प डेस्क भूमिका"],ap:["ഫോൺ / WhatsApp","Phone / WhatsApp","फ़ोन / WhatsApp"],tM:["Mechanic / വർക്കർ","Mechanic / Worker","मैकेनिक / वर्कर"],tD:["Help Desk / ഹെൽപ് ഡെസ്ക്","Help Desk","हेल्प डेस्क"],trial:["45 ദിവസ ട്രയൽ","45-day trial","45 दिन ट्रायल"],
+aAdd:["നമ്പർ ചേർക്കുക","Add Number","नंबर जोड़ें"],aCopy:["കോഡിലേക്ക് മാറ്റാൻ കോപ്പി ചെയ്യുക","Copy Updated List for Code","कोड के लिए सूची कॉपी"],expT:["കാലാവധി കഴിഞ്ഞവ","Expired trials","समाप्त ट्रायल"],
+rm:["നീക്കം ചെയ്യുക","Remove","हटाएँ"],ver:["Verify","Verify","Verify"],unv:["Unverify","Unverify","Unverify"],works:["ലഭിച്ച വർക്കുകൾ","Works Received","प्राप्त काम"],renew:["₹380 പണമടച്ചു / പുതുക്കുക","Renew (₹380 paid)","नवीनीकरण (₹380 दिया)"],readd:["വീണ്ടും ചേർക്കുക","Re-add","फिर जोड़ें"],reset0:["റീസെറ്റ്","Reset","रीसेट"],
+daysLeft:["ദിവസം ബാക്കി","days left","दिन बाकी"],tot:["ആകെ വർക്കുകൾ","Total works","कुल काम"],cnt:["മെക്കാനിക്കുകൾ","Mechanics","मैकेनिक"],
+disc:["ഇത് ഒരു ഡയറക്ടറി മാത്രമാണ്. സേവന നിലവാരം/നിരക്കിന് രാത്രി തുണ ഉത്തരവാദിയല്ല; അടിയന്തരമെങ്കിൽ 112 വിളിക്കുക.","This is a directory only. Rathri Thuna isn’t responsible for service quality or charges. In an emergency, call 112.","यह सिर्फ़ डायरेक्टरी है। सेवा की गुणवत्ता/शुल्क की ज़िम्मेदारी रात्रि तुणा की नहीं। आपात स्थिति में 112 डायल करें।"],
+ok:["ചെയ്തു","Done","हो गया"],copied:["കോപ്പി ചെയ്തു","Copied","कॉपी हुआ"],bad:["എല്ലാ വിവരങ്ങളും ശരിയായി നൽകുക","Please fill the required fields","आवश्यक जानकारी भरें"],badpin:["തെറ്റായ PIN","Wrong PIN","गलत PIN"],
+nofb:["ഫീഡ്‌ബാക്ക് ഇല്ല","No feedback yet","अभी कोई फ़ीडबैक नहीं"],noexp:["ഒന്നുമില്ല","None","कोई नहीं"]};
+const SAFE=[["വാഹനം റോഡരികിലേക്ക് മാറ്റി ഹസാർഡ് ലൈറ്റ് ഇടുക.","Pull to the roadside and switch on hazard lights.","वाहन किनारे लगाकर हैज़र्ड लाइट चालू करें।"],["എല്ലാവരും വാഹനത്തിന് പുറത്ത്, ഗാർഡ്‌റെയിലിന് പിന്നിൽ നിൽക്കുക.","Everyone steps out and stands behind the guardrail.","सभी बाहर निकलकर गार्डरेल के पीछे खड़े हों।"],["റിഫ്ലക്ടർ / ത്രികോണം വാഹനത്തിന് പിന്നിൽ വയ്ക്കുക.","Place a reflector or triangle behind the vehicle.","वाहन के पीछे रिफ्लेक्टर/त्रिकोण रखें।"],["ലൊക്കേഷൻ അഡ്മിന് അയച്ച് ഹെൽപ് ഡെസ്ക്കിനെ വിളിക്കുക.","Share your location and call the Help Desk.","लोकेशन भेजकर हेल्प डेस्क को कॉल करें।"],["അപരിചിതർക്ക് ഡോർ തുറക്കരുത്; അപകടമെങ്കിൽ 112.","Don’t open doors to strangers; call 112 if unsafe.","अजनबियों के लिए दरवाज़ा न खोलें; खतरा हो तो 112।"]];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ld=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LI={ml:0,en:1,hi:2};
+let lang=ld("rt_lang","ml"),mechs=ld("addedMechanics",[]),deleted=ld("deletedIds",[]),expired=ld("expiredMechanics",[]),wc=ld("workCounts",{}),fbs=ld("feedback",[]);
+let dist="all",svc="all",q="",loc=null,rating=5,admin=false,gps=null;
+try{admin=sessionStorage.getItem("rt_admin")==="1"}catch(e){}
+const t=k=>(T[k]||[k,k,k])[LI[lang]];
+const dn=(code)=>{const d=DS.find(x=>x[0]===code);return d?d[1+LI[lang]]:""};
+const sn=(code)=>{const s=SV.find(x=>x[0]===code);return s?s[1+LI[lang]]:code};
+const dByMl=ml=>DS.find(d=>d[1]===ml)||DS[0];
+function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2200)}
+function copy(txt){const done=()=>toast(t("copied"));if(navigator.clipboard)navigator.clipboard.writeText(txt).then(done,()=>fb());else fb();function fb(){const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}a.remove();done()}}
+const wa=(num,text)=>"https://wa.me/"+String(num).replace(/\D/g,"").replace(/^(\d{10})$/,"91$1")+"?text="+encodeURIComponent(text);
+function hav(a,b,c,d){const r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742*Math.asin(Math.sqrt(x))}
+function sweep(){const keep=[];let ch=false;mechs.forEach(m=>{if(m.trial&&!m.renewed&&m.joinedAt&&Date.now()-m.joinedAt>FREE_MS){expired.push(m);ch=true}else keep.push(m)});if(ch){mechs=keep;sv("addedMechanics",mechs);sv("expiredMechanics",expired)}}
+const DEFAULTS=[];
+const all=()=>DEFAULTS.concat(mechs).filter(m=>!deleted.includes(m.id));
+function coords(m){const txt=(m.areas||"").toLowerCase();const tw=TW.find(x=>txt.includes(x[0].toLowerCase())||(m.areas||"").includes(x[1]));if(tw)return[tw[2],tw[3]];const d=dByMl(m.district);return[d[4],d[5]]}
+function applyLang(){
+document.documentElement.lang=lang;
+$$("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+$$("[data-p]").forEach(e=>e.placeholder=t(e.dataset.p));
+$$("#lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===lang));
+$("#town").innerHTML='<option value="">'+t("pick")+"</option>"+TW.map((x,i)=>`<option value="${i}">${lang==="ml"?x[1]:x[0]}</option>`).join("");
+if(loc&&loc.town!=null)$("#town").value=loc.town;
+$("#pD").innerHTML=[["all",t("all_d")]].concat(DS.map(d=>[d[0],d[1+LI[lang]]])).map(x=>`<button data-d="${x[0]}" class="${dist===x[0]?"on":""}">${esc(x[1])}</button>`).join("");
+$("#pS").innerHTML=[["all",t("all_s")]].concat(SV.map(s=>[s[0],s[1+LI[lang]]])).map(x=>`<button data-s="${x[0]}" class="${svc===x[0]?"on":""}">${esc(x[1])}</button>`).join("");
+$("#safeUl").innerHTML=SAFE.map(s=>"<li>"+s[LI[lang]]+"</li>").join("");
+$("#asv").innerHTML=SV.map(s=>`<label><input type="checkbox" class="asv" value="${s[0]}" style="width:auto"> ${s[1+LI[lang]]}</label>`).join(" ");
+$("#stars").innerHTML=[1,2,3,4,5].map(n=>`<button data-r="${n}" class="${n<=rating?"on":""}" aria-label="${n}">★</button>`).join("");
+if(loc)$("#locStat").textContent="📍 "+t("near")+": "+loc.label;
+render();}
+function card(m){
+const d=dByMl(m.district),cnt=wc[m.id]||0;
+const left=m.trial&&!m.renewed&&m.joinedAt?Math.max(0,Math.ceil((FREE_MS-(Date.now()-m.joinedAt))/86400000)):null;
+const sv2=(m.services||[]).map(sn).join(", ");
+return `<article class="m"><h4>${esc(m.name)}${m.verified?`<span class="badge vb">✔ ${t("verified")}</span>`:""}${left!==null&&admin?`<span class="badge tb">${left} ${t("daysLeft")}</span>`:""}</h4>
+<p class="mut">${esc(d[1+LI[lang]])}${m.areas?" · "+esc(m.areas):""}</p><p class="mut">${esc(sv2)}</p>
+${m._km!=null?`<p class="dist">≈ ${m._km.toFixed(1)} km</p>`:""}
+<div class="row"><a class="btn pri" data-hit="${m.id}" data-k="call" href="tel:+91${esc(m.phone)}">${t("call")}</a><a class="btn wa" data-hit="${m.id}" data-k="wa" target="_blank" rel="noopener" href="${wa(m.phone,"രാത്രി തുണ: "+m.name)}">💬 WhatsApp</a></div>
+${admin?`<div class="adm"><div class="row"><span class="badge tb">${t("works")}: ${cnt}</span><button class="btn sm" data-a="inc" data-id="${m.id}">+1</button><button class="btn sm" data-a="dec" data-id="${m.id}">−1</button><button class="btn sm" data-a="r0" data-id="${m.id}">${t("reset0")}</button></div>
+<div class="row" style="margin-top:6px"><button class="btn sm" data-a="vf" data-id="${m.id}">${m.verified?t("unv"):t("ver")}</button>${m.trial&&!m.renewed?`<button class="btn sm" data-a="renew" data-id="${m.id}">${t("renew")}</button>`:""}<button class="btn sm" data-a="rm" data-id="${m.id}">${t("rm")}</button></div></div>`:""}</article>`}
+function render(){
+sweep();
+const all2=all();
+const list=all2.filter(m=>m.type!=="d");
+$("#deskExtra").innerHTML=all2.filter(m=>m.type==="d").map(m=>`<span class="chip">${esc(m.name)}: <a style="color:var(--gold)" href="tel:+91${esc(m.phone)}">${esc(m.phone)}</a> <a class="btn wa sm" target="_blank" rel="noopener" href="${wa(m.phone,"രാത്രി തുണ")}">WhatsApp</a>${admin?` <button class="btn sm" data-a="rm" data-id="${m.id}">${t("rm")}</button>`:""}</span>`).join("");
+const ql=q.trim().toLowerCase();
+let r=list.filter(m=>(dist==="all"||dByMl(m.district)[0]===dist)&&(svc==="all"||(m.services||[]).includes(svc))&&(!ql||((m.areas||"")+" "+m.name+" "+m.district).toLowerCase().includes(ql)));
+r.forEach(m=>{if(loc){const c=coords(m);m._km=hav(loc.lat,loc.lng,c[0],c[1])}else m._km=null});
+if(loc)r.sort((a,b)=>a._km-b._km);
+$("#list").innerHTML=r.map(card).join("");
+const e=$("#empty");
+if(!r.length){const place=q||(dist!=="all"?dn(dist):"")||(loc?loc.label:"");const svT=svc!=="all"?sn(svc):"";
+const msg="രാത്രി തുണ ഹെൽപ് ഡെസ്ക്: സഹായം വേണം. സ്ഥലം/ജില്ല: "+(place||"-")+(svT?" | സർവീസ്: "+svT:"");
+e.classList.remove("hid");e.innerHTML=`<h2>🛟 ${t("emT")}</h2><p>${t("emD")}</p><div class="row"><a class="btn pri" href="tel:+917356250424">📞 +91 73562 50424</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/${DESK}?text=${encodeURIComponent(msg)}">💬 ${t("emW")}</a></div>`}else e.classList.add("hid");
+const as=$("#adminStrip");as.classList.toggle("hid",!admin);
+if(admin){const tot=Object.values(wc).reduce((a,b)=>a+b,0);as.innerHTML=`<div class="strip"><span>🛠️ ${t("cnt")}: <b>${list.length}</b></span><span>📊 ${t("tot")}: <b>${tot}</b></span><span>⏳ ${t("expT")}: <b>${expired.length}</b></span></div>`}
+$("#admLogin").classList.toggle("hid",admin);$("#admPanel").classList.toggle("hid",!admin);
+$("#expList").innerHTML=expired.length?expired.map(m=>`<div class="row" style="margin:6px 0"><span>${esc(m.name)} (${esc(m.phone)})</span><button class="btn sm" data-a="readd" data-id="${m.id}">${t("readd")}</button><button class="btn sm" data-a="renewx" data-id="${m.id}">${t("renew")}</button></div>`).join(""):`<p class="mut">${t("noexp")}</p>`;
+$("#fbList").innerHTML=fbs.length?fbs.map((f,i)=>`<div class="m" style="margin-top:8px"><b>${esc(f.name)}</b> · ${esc(f.district)} · ${"★".repeat(f.rating)}<p>${esc(f.msg)}</p>${admin?`<button class="btn sm" data-a="fdel" data-id="${i}">${t("rm")}</button>`:""}</div>`).join(""):`<p class="mut">${t("nofb")}</p>`}
+function setLoc(lat,lng,label,town){loc={lat,lng,label,town};$("#locStat").textContent="📍 "+t("near")+": "+label;render()}
+$("#detect").onclick=()=>{if(!navigator.geolocation){$("#locStat").textContent=t("gpsFail");return}
+navigator.geolocation.getCurrentPosition(p=>{let b=null,bd=1e9;TW.forEach((x,i)=>{const k=hav(p.coords.latitude,p.coords.longitude,x[2],x[3]);if(k<bd){bd=k;b=x}});setLoc(p.coords.latitude,p.coords.longitude,(lang==="ml"?b[1]:b[0])+" (~"+bd.toFixed(0)+" km)",null)},()=>{$("#locStat").textContent=t("gpsFail")},{enableHighAccuracy:true,timeout:10000})};
+$("#town").onchange=e=>{if(e.target.value==="")return;const x=TW[+e.target.value];setLoc(x[2],x[3],lang==="ml"?x[1]:x[0],+e.target.value);dist=x[4]; applyLang()};
+$("#lang").onclick=e=>{const l=e.target.dataset.l;if(l){lang=l;sv("rt_lang",l);applyLang()}};
+$("#pD").onclick=e=>{if(e.target.dataset.d){dist=e.target.dataset.d;applyLang()}};
+$("#pS").onclick=e=>{if(e.target.dataset.s){svc=e.target.dataset.s;applyLang()}};
+$("#q").oninput=e=>{q=e.target.value;render()};
+$("#reset").onclick=()=>{dist="all";svc="all";q="";$("#q").value="";loc=null;$("#locStat").textContent="";$("#town").value="";applyLang()};
+const last={};
+document.addEventListener("click",e=>{const h=e.target.closest("[data-hit]");if(!h)return;const k=h.dataset.hit+h.dataset.k,n=Date.now();if(last[k]&&n-last[k]<10000)return;last[k]=n;wc[h.dataset.hit]=(wc[h.dataset.hit]||0)+1;sv("workCounts",wc);setTimeout(render,50)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,id=b.dataset.id;
+const m=mechs.find(x=>x.id===id);
+if(a==="inc")wc[id]=(wc[id]||0)+1;
+else if(a==="dec")wc[id]=Math.max(0,(wc[id]||0)-1);
+else if(a==="r0")delete wc[id];
+else if(a==="vf"&&m){m.verified=!m.verified;sv("addedMechanics",mechs)}
+else if(a==="renew"&&m){m.renewed=true;m.trial=false;m.paidAt=Date.now();sv("addedMechanics",mechs)}
+else if(a==="rm"){mechs=mechs.filter(x=>x.id!==id);deleted.push(id);sv("addedMechanics",mechs);sv("deletedIds",deleted)}
+else if(a==="readd"||a==="renewx"){const x=expired.find(z=>z.id===id);if(x){expired=expired.filter(z=>z.id!==id);x.joinedAt=Date.now();if(a==="renewx"){x.renewed=true;x.trial=false}mechs.push(x);sv("addedMechanics",mechs);sv("expiredMechanics",expired)}}
+else if(a==="fdel"){fbs.splice(+id,1);sv("feedback",fbs)}
+sv("workCounts",wc);toast(t("ok"));render()});
+$("#unlock").onclick=()=>{if($("#pin").value===ADMIN_PIN){admin=true;try{sessionStorage.setItem("rt_admin","1")}catch(e){}$("#pin").value="";render()}else toast(t("badpin"))};
+$("#lockA").onclick=()=>{admin=false;try{sessionStorage.removeItem("rt_admin")}catch(e){}render()};
+$("#aAdd").onclick=()=>{const name=$("#an").value.trim(),ph=$("#ap").value.replace(/\D/g,"").slice(-10),sels=$$(".asv:checked").map(x=>x.value);
+if(!name||ph.length!==10){toast(t("bad"));return}
+mechs.push({id:"m"+Date.now(),name,phone:ph,district:$("#ad").value,areas:$("#aa").value.trim(),services:sels,type:$("#at").value,trial:$("#atr").checked,verified:$("#av").checked,joinedAt:Date.now()});
+sv("addedMechanics",mechs);["an","ap","aa"].forEach(i=>$("#"+i).value="");$$(".asv").forEach(x=>x.checked=false);$("#av").checked=false;toast(t("ok"));render()};
+$("#aCopy").onclick=()=>copy("const DEFAULTS = "+JSON.stringify(mechs,null,2)+";");
+$("#gpsShare").onclick=()=>{const note=$("#shNote").value.trim(),place=$("#shPlace").value.trim();
+const send=(link,co)=>{const msg="🌙 രാത്രി തുണ – Breakdown\n"+(co?"Location: "+link+"\nGPS: "+co+"\n":"Place: "+(place||"-")+"\n")+"District: "+(dist!=="all"?dn(dist):"-")+"\nService: "+(svc!=="all"?sn(svc):"-")+"\nNote: "+(note||"-")+(place&&co?"\nLandmark: "+place:"");
+gps={link,msg};$("#shWa").href="https://wa.me/"+DESK+"?text="+encodeURIComponent(msg);$("#shWa").classList.remove("hid");$("#shCopy").classList.toggle("hid",!link);$("#shStat").textContent=co?"✔ "+co:""};
+if(!navigator.geolocation){if(!place){toast(t("gpsFail"));return}send("",null);return}
+navigator.geolocation.getCurrentPosition(p=>{const co=p.coords.latitude.toFixed(6)+","+p.coords.longitude.toFixed(6);send("https://www.google.com/maps?q="+co,co)},()=>{toast(t("gpsFail"));if(place)send("",null)},{enableHighAccuracy:true,timeout:10000})};
+$("#shCopy").onclick=()=>gps&&copy(gps.link);
+$("#jSend").onclick=()=>{const n=$("#jn").value.trim(),p=$("#jp").value.trim();if(!n||p.replace(/\D/g,"").length<10){toast(t("bad"));return}
+window.open(wa(DESK,"🛠️ രാത്രി തുണ – Join request\nName: "+n+"\nPhone: "+p+"\nDistrict: "+$("#jd").value+"\nAreas: "+$("#ja").value+"\nServices: "+$("#js").value+"\nOffer: First 45 days free, then ₹380/month"),"_blank")};
+$("#gpCopy").onclick=()=>copy("7356250424");
+$("#pSend").onclick=()=>window.open(wa(DESK,"💳 രാത്രി തുണ – ₹380 payment via Google Pay\nMechanic: "+$("#pn").value+"\nRef: "+$("#pm").value),"_blank");
+$("#stars").onclick=e=>{if(e.target.dataset.r){rating=+e.target.dataset.r;$$("#stars button").forEach(b=>b.classList.toggle("on",+b.dataset.r<=rating))}};
+$("#fSave").onclick=()=>{const name=$("#fn").value.trim(),msg=$("#fm").value.trim();if(!name||!msg){toast(t("bad"));return}fbs.unshift({name,district:$("#fd").value,rating,msg,at:Date.now()});sv("feedback",fbs);$("#fm").value="";toast(t("ok"));render()};
+$("#fWa").onclick=()=>{const name=$("#fn").value.trim(),msg=$("#fm").value.trim();if(!name||!msg){toast(t("bad"));return}window.open(wa(DESK,"⭐ രാത്രി തുണ feedback\n"+name+" ("+$("#fd").value+") "+rating+"/5\n"+msg),"_blank")};
+$("#share").onclick=()=>{const d={title:"രാത്രി തുണ (Rathri Thuna)",text:"Night vehicle breakdown help – Alappuzha, Ernakulam, Kottayam",url:location.href};if(navigator.share)navigator.share(d).catch(()=>{});else copy(d.url)};
+/* photos: SVG illustrations */
+const P=(bg,body)=>`<svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg" role="img"><rect width="320" height="190" fill="${bg}"/><circle cx="262" cy="38" r="16" fill="#FBBF24" opacity=".9"/><circle cx="270" cy="33" r="14" fill="${bg}"/><rect y="150" width="320" height="40" fill="#0D111A"/><rect y="168" width="320" height="3" fill="#F59E0B" opacity=".4"/>${body}</svg>`;
+const car=`<rect x="70" y="100" width="150" height="38" rx="10" fill="#94A3B8"/><path d="M95 100l18-26h60l20 26z" fill="#64748B"/><circle cx="105" cy="140" r="17" fill="#0B0F17" stroke="#F8FAFC" stroke-width="3"/><circle cx="190" cy="140" r="17" fill="#0B0F17" stroke="#F8FAFC" stroke-width="3"/>`;
+const man=`<circle cx="250" cy="102" r="9" fill="#FBBF24"/><rect x="241" y="113" width="18" height="30" rx="6" fill="#F59E0B"/><rect x="236" y="143" width="10" height="9" fill="#F8FAFC"/><rect x="254" y="143" width="10" height="9" fill="#F8FAFC"/><path d="M241 122l-22 12" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>`;
+const PH=[P("#131926",`<circle cx="130" cy="125" r="34" fill="#0B0F17" stroke="#F8FAFC" stroke-width="8"/><circle cx="130" cy="125" r="8" fill="#F59E0B"/>${man}`),P("#0D111A",car+man+`<rect x="60" y="62" width="4" height="40" fill="#F59E0B"/><path d="M52 64h20" stroke="#F59E0B" stroke-width="4"/>`),P("#131926",`<rect x="40" y="96" width="120" height="42" rx="6" fill="#F59E0B"/><rect x="160" y="108" width="50" height="30" rx="6" fill="#FBBF24"/><path d="M60 96l80-34" stroke="#94A3B8" stroke-width="5"/><circle cx="75" cy="142" r="14" fill="#0B0F17" stroke="#F8FAFC" stroke-width="3"/><circle cx="190" cy="142" r="14" fill="#0B0F17" stroke="#F8FAFC" stroke-width="3"/>${man}`)];
+$("#photos").innerHTML=PH.map((s,i)=>`<figure>${s}<figcaption data-i="c${i+1}"></figcaption></figure>`).join("");
+applyLang();
+</script>
+</body>
+</html>
